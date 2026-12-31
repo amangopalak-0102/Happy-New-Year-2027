@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070713">
+  <title>HAPPY NEW YEAR // 2027</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="fireworks"></canvas>
+
+  <!-- COUNTDOWN SCREEN -->
+  <section id="countdownScreen" class="screen">
+
+<div class="countdown-energy-layer">
+  <svg viewBox="0 0 1440 900" preserveAspectRatio="none">
+
+    <!-- CYAN CLUSTER -->
+    <g class="vein-cluster cyan-cluster">
+      <path d="M-20 180 L100 210 L180 160 L260 210 L350 180 L430 280 L520 260 L720 450"/>
+      <path d="M-20 250 L130 270 L210 240 L300 300 L390 270 L500 350 L720 450"/>
+      <path d="M40 100 L170 160 L250 130 L360 220 L450 210 L720 450"/>
+      <path d="M-20 340 L120 320 L230 370 L340 340 L460 410 L720 450"/>
+      <path d="M70 420 L200 390 L310 440 L430 420 L720 450"/>
+    </g>
+
+    <g class="vein-cluster cyan-cluster right-cluster">
+      <path d="M1460 180 L1340 210 L1260 160 L1180 210 L1090 180 L1010 280 L920 260 L720 450"/>
+      <path d="M1460 250 L1310 270 L1230 240 L1140 300 L1050 270 L940 350 L720 450"/>
+      <path d="M1400 100 L1270 160 L1190 130 L1080 220 L990 210 L720 450"/>
+      <path d="M1460 340 L1320 320 L1210 370 L1100 340 L980 410 L720 450"/>
+      <path d="M1370 420 L1240 390 L1130 440 L1010 420 L720 450"/>
+    </g>
+
+    <!-- RED CLUSTER -->
+    <g class="vein-cluster red-cluster">
+      <path d="M-20 520 L120 480 L220 520 L320 470 L420 510 L520 480 L720 450"/>
+      <path d="M-20 620 L150 570 L250 600 L350 550 L470 520 L720 450"/>
+      <path d="M20 720 L170 650 L290 670 L400 590 L720 450"/>
+      <path d="M-20 440 L130 450 L240 420 L370 470 L500 450 L720 450"/>
+      <path d="M70 850 L220 740 L340 720 L470 600 L720 450"/>
+    </g>
+
+    <g class="vein-cluster red-cluster right-cluster">
+      <path d="M1460 520 L1320 480 L1220 520 L1120 470 L1020 510 L920 480 L720 450"/>
+      <path d="M1460 620 L1290 570 L1190 600 L1090 550 L970 520 L720 450"/>
+      <path d="M1420 720 L1270 650 L1150 670 L1040 590 L720 450"/>
+      <path d="M1460 440 L1310 450 L1200 420 L1070 470 L940 450 L720 450"/>
+      <path d="M1370 850 L1220 740 L1100 720 L970 600 L720 450"/>
+    </g>
+
+    <!-- GOLD CLUSTER -->
+    <g class="vein-cluster gold-cluster">
+      <path d="M-20 80 L130 130 L230 100 L340 180 L450 160 L720 450"/>
+      <path d="M-20 300 L150 250 L270 290 L390 240 L520 320 L720 450"/>
+      <path d="M-20 760 L140 700 L260 720 L380 640 L500 570 L720 450"/>
+      <path d="M50 900 L200 790 L330 770 L460 650 L720 450"/>
+      <path d="M-20 400 L120 380 L260 410 L390 380 L530 430 L720 450"/>
+    </g>
+
+    <g class="vein-cluster gold-cluster right-cluster">
+      <path d="M1460 80 L1310 130 L1210 100 L1100 180 L990 160 L720 450"/>
+      <path d="M1460 300 L1290 250 L1170 290 L1050 240 L920 320 L720 450"/>
+      <path d="M1460 760 L1300 700 L1180 720 L1060 640 L940 570 L720 450"/>
+      <path d="M1390 900 L1240 790 L1110 770 L980 650 L720 450"/>
+      <path d="M1460 400 L1320 380 L1180 410 L1050 380 L910 430 L720 450"/>
+    </g>
+
+  </svg>
+</div>
+
+    <div class="top-label">✦ GLOBAL CELEBRATION NETWORK ✦</div>
+
+    <div class="loading-box">
+      <div class="system-status">
+        <span class="pulse"></span>
+        SYSTEM WAITING FOR MIDNIGHT
+      </div>
+
+      <h1 class="loading-title">SOMETHING<br><span>BEAUTIFUL</span><br>IS COMING.</h1>
+
+      <p class="loading-sub">PREPARING YOUR NEXT CHAPTER...</p>
+
+      <div class="timer" id="timer">
+        <div class="time-unit">
+          <span id="days">00</span>
+          <small>DAYS</small>
+        </div>
+        <b>:</b>
+        <div class="time-unit">
+          <span id="hours">00</span>
+          <small>HOURS</small>
+        </div>
+        <b>:</b>
+        <div class="time-unit">
+          <span id="minutes">00</span>
+          <small>MINUTES</small>
+        </div>
+        <b>:</b>
+        <div class="time-unit">
+          <span id="seconds">00</span>
+          <small>SECONDS</small>
+        </div>
+      </div>
+
+      <div class="progress-track">
+        <div class="progress-bar"></div>
+      </div>
+
+      <p class="bottom-label">NEXT DESTINATION: 2027 // IST</p>
+    </div>
+
+    <div class="footer-label">THE FUTURE IS ALMOST HERE.</div>
+  </section>
+
+  <!-- FINAL 10 SECOND COUNTDOWN -->
+  <section id="finalCountdown" class="screen hidden">
+    <p class="final-label">THE MOMENT IS ALMOST HERE</p>
+    <div id="bigNumber">10</div>
+    <p class="final-sub">GET READY FOR 2027 ✦</p>
+  </section>
+
+  <!-- NEW YEAR CELEBRATION -->
+  <section id="celebration" class="screen hidden">
+  
+    <div class="celebration-content">
+
+      <p class="celebration-label">✦ A NEW BEGINNING ✦</p>
+
+      <h1 class="happy-title">
+        HAPPY<br>
+        <span>NEW YEAR</span>
+      </h1>
+
+      <div class="year">2027</div>
+
+      <div class="neon-line"></div>
+
+      <p class="wish">
+        May this year bring you endless happiness,
+        unforgettable memories, genuine people
+        and opportunities beyond your imagination.
+        <br><br>
+        May you find courage in difficult moments,
+        strength in every challenge and reasons
+        to smile in the little things.
+        <br><br>
+        Leave behind what held you back.
+        Carry forward everything that made you stronger.
+        Chase your dreams, take your chances
+        and make every moment count.
+        <br><br>
+        Here's to fresh beginnings, beautiful surprises
+        and a year worth remembering.
+      </p>
+
+      <div class="quote">
+        "A new year doesn't guarantee a better story.
+        It gives you another page to write one.
+        Make every line count."
+      </div>
+
+      <div class="quote-author">// YOUR STORY. YOUR RULES.</div>
+
+      <div class="final-wish">WISHING YOU AN INCREDIBLE 2027 ✦</div>
+
+      <div class="tap-hint">✧ TAP ANYWHERE FOR FIREWORKS ✧</div>
+
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
